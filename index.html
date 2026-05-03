@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner | Intelligent Travel Timing</title>
+    <meta name="description" content="Intelligently find the best window of time for your next trip based on weather, seasonality, and crowd data.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <div class="app-background">
+        <div class="gradient-sphere sphere-1"></div>
+        <div class="gradient-sphere sphere-2"></div>
+    </div>
+
+    <nav class="navbar glass-panel">
+        <div class="nav-brand">
+            <span class="brand-icon">✨</span>
+            <span class="brand-text">Trip Planner</span>
+        </div>
+        <div class="nav-links">
+            <a href="#" class="nav-link active">Plan a Trip</a>
+            <a href="#" class="nav-link">Timeframe Match</a>
+            <a href="#" class="nav-link">My Wishlist</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="hero-section">
+            <h1 class="hero-title">Discover the <span class="text-gradient">Perfect Time</span><br>to Explore the World.</h1>
+            <p class="hero-subtitle">Stop guessing. We analyze weather, crowds, and events to find the absolute best window for your next adventure.</p>
+        </header>
+
+        <section class="planner-card glass-panel">
+            <div class="planner-step active" id="step-destination">
+                <div class="step-header">
+                    <span class="step-number">01</span>
+                    <h2>Where do you want to go?</h2>
+                </div>
+                
+                <div class="input-group">
+                    <div class="search-wrapper">
+                        <span class="search-icon">📍</span>
+                        <input type="text" id="destination-input" class="modern-input" placeholder="e.g., Tokyo, Japan or Paris, France" autocomplete="off">
+                    </div>
+                    <!-- Autocomplete dropdown placeholder -->
+                    <div class="autocomplete-results hidden" id="autocomplete-results"></div>
+                </div>
+
+                <div class="selected-destinations" id="selected-destinations">
+                    <!-- Chips will go here -->
+                </div>
+                
+                <div class="step-actions">
+                    <button class="btn btn-primary" id="btn-next-activities">Continue to Activities <span class="arrow">→</span></button>
+                </div>
+            </div>
+            
+            <!-- Future steps (Activities, Results) will be implemented here -->
+        </section>
+    </main>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+</body>
+</html>
